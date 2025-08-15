@@ -1,4 +1,4 @@
-from test import test
+# from test import test
 from app import app
 
 if __name__ == "__main__":
